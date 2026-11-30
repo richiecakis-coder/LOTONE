@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T01:07:30.816770+00:00",
+  "updatedAt": "2026-11-30T10:17:56.001261+00:00",
   "products": [
     {
       "id": "5-amino-1mq-50",
@@ -90,9 +90,9 @@
       "name": "Epitalon 10",
       "price": 0,
       "homiePrice": 0,
-      "stock": 20,
+      "stock": 30,
       "warehouses": {
-        "R1": 0,
+        "R1": 10,
         "R2": 0,
         "R3": 20
       }
@@ -294,9 +294,9 @@
       "name": "R-10",
       "price": 79,
       "homiePrice": 55,
-      "stock": 23,
+      "stock": 33,
       "warehouses": {
-        "R1": 13,
+        "R1": 23,
         "R2": 0,
         "R3": 10
       }
@@ -330,9 +330,9 @@
       "name": "R-30",
       "price": 149,
       "homiePrice": 115,
-      "stock": 20,
+      "stock": 30,
       "warehouses": {
-        "R1": 5,
+        "R1": 15,
         "R2": 0,
         "R3": 15
       }
@@ -378,9 +378,9 @@
       "name": "R-60",
       "price": 169,
       "homiePrice": 149,
-      "stock": 3,
+      "stock": 12,
       "warehouses": {
-        "R1": 3,
+        "R1": 12,
         "R2": 0,
         "R3": 0
       }
@@ -402,9 +402,9 @@
       "name": "Selank 30",
       "price": 79,
       "homiePrice": 59,
-      "stock": 42,
+      "stock": 43,
       "warehouses": {
-        "R1": 27,
+        "R1": 28,
         "R2": 0,
         "R3": 15
       }
@@ -486,9 +486,9 @@
       "name": "T-50",
       "price": 0,
       "homiePrice": 0,
-      "stock": 9,
+      "stock": 8,
       "warehouses": {
-        "R1": 9,
+        "R1": 8,
         "R2": 0,
         "R3": 0
       }
@@ -510,9 +510,9 @@
       "name": "Tesa10",
       "price": 79,
       "homiePrice": 69,
-      "stock": 19,
+      "stock": 29,
       "warehouses": {
-        "R1": 0,
+        "R1": 10,
         "R2": 0,
         "R3": 19
       }
@@ -558,9 +558,9 @@
       "name": "Vendor Bac 10mL",
       "price": 30,
       "homiePrice": 20,
-      "stock": 64,
+      "stock": 94,
       "warehouses": {
-        "R1": 38,
+        "R1": 68,
         "R2": 9,
         "R3": 17
       }
@@ -594,9 +594,9 @@
       "name": "Wolverine 10",
       "price": 69,
       "homiePrice": 49,
-      "stock": 10,
+      "stock": 20,
       "warehouses": {
-        "R1": 10,
+        "R1": 20,
         "R2": 0,
         "R3": 0
       }
