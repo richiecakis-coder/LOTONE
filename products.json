@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T23:32:17.856876+00:00",
+  "updatedAt": "2026-12-01T14:34:15.451306+00:00",
   "products": [
     {
       "id": "5-amino-1mq-50",
@@ -54,9 +54,9 @@
       "name": "Cialis tablets (mg unconfirmed)",
       "price": 0,
       "homiePrice": 0,
-      "stock": 1500,
+      "stock": 1450,
       "warehouses": {
-        "R1": 1500,
+        "R1": 1450,
         "R2": 0,
         "R3": 0
       }
@@ -170,13 +170,13 @@
       }
     },
     {
-      "id": "hgh-191aa-10-iu-kit",
-      "name": "HGH 191aa 10 IU (kit)",
+      "id": "hgh-191aa-10",
+      "name": "HGH 191AA 10",
       "price": 0,
       "homiePrice": 0,
-      "stock": 0,
+      "stock": 1,
       "warehouses": {
-        "R1": 0,
+        "R1": 1,
         "R2": 0,
         "R3": 0
       }
@@ -198,9 +198,9 @@
       "name": "Klow 80",
       "price": 149,
       "homiePrice": 129,
-      "stock": 24,
+      "stock": 23,
       "warehouses": {
-        "R1": 9,
+        "R1": 8,
         "R2": 8,
         "R3": 7
       }
@@ -234,9 +234,9 @@
       "name": "Mots40",
       "price": 115,
       "homiePrice": 89,
-      "stock": 44,
+      "stock": 43,
       "warehouses": {
-        "R1": 7,
+        "R1": 6,
         "R2": 9,
         "R3": 28
       }
@@ -438,9 +438,9 @@
       "name": "SS-31 10",
       "price": 69,
       "homiePrice": 49,
-      "stock": 41,
+      "stock": 40,
       "warehouses": {
-        "R1": 9,
+        "R1": 8,
         "R2": 0,
         "R3": 32
       }
