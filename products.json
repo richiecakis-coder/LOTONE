@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T12:53:33.371221+00:00",
+  "updatedAt": "2026-12-03T15:38:02.433192+00:00",
   "products": [
     {
       "id": "5-amino-1mq-50",
@@ -64,7 +64,7 @@
     {
       "id": "cjc-no-dac-ipa-5-5-mg",
       "name": "CJC (no DAC)/IPA 5/5 mg",
-      "price": 79,
+      "price": 69,
       "homiePrice": 69,
       "stock": 8,
       "warehouses": {
@@ -330,9 +330,9 @@
       "name": "R-30",
       "price": 149,
       "homiePrice": 115,
-      "stock": 30,
+      "stock": 29,
       "warehouses": {
-        "R1": 15,
+        "R1": 14,
         "R2": 0,
         "R3": 15
       }
@@ -520,7 +520,7 @@
     {
       "id": "tesa5",
       "name": "Tesa5",
-      "price": 65,
+      "price": 59,
       "homiePrice": 49,
       "stock": 2,
       "warehouses": {
