@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T17:43:59.475955+00:00",
+  "updatedAt": "2026-12-05T00:40:47.340955+00:00",
   "products": [
     {
       "id": "5-amino-1mq-50",
@@ -486,9 +486,9 @@
       "name": "T-50",
       "price": 0,
       "homiePrice": 0,
-      "stock": 8,
+      "stock": 7,
       "warehouses": {
-        "R1": 8,
+        "R1": 7,
         "R2": 0,
         "R3": 0
       }
