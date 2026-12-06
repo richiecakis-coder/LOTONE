@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T23:52:16.066694+00:00",
+  "updatedAt": "2026-12-06T06:01:39.441698+00:00",
   "products": [
     {
       "id": "5-amino-1mq-50",
@@ -90,9 +90,9 @@
       "name": "Epitalon 10",
       "price": 0,
       "homiePrice": 0,
-      "stock": 30,
+      "stock": 29,
       "warehouses": {
-        "R1": 10,
+        "R1": 9,
         "R2": 0,
         "R3": 20
       }
@@ -198,9 +198,9 @@
       "name": "Klow 80",
       "price": 149,
       "homiePrice": 129,
-      "stock": 23,
+      "stock": 22,
       "warehouses": {
-        "R1": 8,
+        "R1": 7,
         "R2": 8,
         "R3": 7
       }
@@ -390,9 +390,9 @@
       "name": "Selank 10",
       "price": 49,
       "homiePrice": 29,
-      "stock": 21,
+      "stock": 22,
       "warehouses": {
-        "R1": 8,
+        "R1": 9,
         "R2": 8,
         "R3": 5
       }
