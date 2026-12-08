@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T15:58:09.525378+00:00",
+  "updatedAt": "2026-12-08T04:55:09.511914+00:00",
   "products": [
     {
       "id": "5-amino-1mq-50",
@@ -234,9 +234,9 @@
       "name": "Mots40",
       "price": 115,
       "homiePrice": 89,
-      "stock": 43,
+      "stock": 53,
       "warehouses": {
-        "R1": 6,
+        "R1": 16,
         "R2": 9,
         "R3": 28
       }
@@ -390,9 +390,9 @@
       "name": "Selank 10",
       "price": 49,
       "homiePrice": 29,
-      "stock": 22,
+      "stock": 21,
       "warehouses": {
-        "R1": 9,
+        "R1": 8,
         "R2": 8,
         "R3": 5
       }
@@ -402,9 +402,9 @@
       "name": "Selank 30",
       "price": 79,
       "homiePrice": 59,
-      "stock": 42,
+      "stock": 41,
       "warehouses": {
-        "R1": 27,
+        "R1": 26,
         "R2": 0,
         "R3": 15
       }
@@ -450,9 +450,9 @@
       "name": "SS-31 50",
       "price": 99,
       "homiePrice": 79,
-      "stock": 18,
+      "stock": 28,
       "warehouses": {
-        "R1": 2,
+        "R1": 12,
         "R2": 0,
         "R3": 16
       }
