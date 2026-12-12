@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T04:25:45.275832+00:00",
+  "updatedAt": "2026-12-12T19:57:46.129335+00:00",
   "products": [
     {
       "id": "5-amino-1mq-50",
@@ -546,9 +546,9 @@
       "name": "TestE250",
       "price": 129,
       "homiePrice": 79,
-      "stock": 13,
+      "stock": 12,
       "warehouses": {
-        "R1": 13,
+        "R1": 12,
         "R2": 0,
         "R3": 0
       }
