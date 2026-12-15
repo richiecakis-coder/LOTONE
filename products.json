@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T14:42:40.958999+00:00",
+  "updatedAt": "2026-12-15T11:51:45.309698+00:00",
   "products": [
     {
       "id": "5-amino-1mq-50",
@@ -10,6 +10,18 @@
       "warehouses": {
         "R1": 9,
         "R2": 9,
+        "R3": 0
+      }
+    },
+    {
+      "id": "adamax-10",
+      "name": "Adamax 10",
+      "price": 0,
+      "homiePrice": 0,
+      "stock": 9,
+      "warehouses": {
+        "R1": 9,
+        "R2": 0,
         "R3": 0
       }
     },
@@ -198,9 +210,9 @@
       "name": "Klow 80",
       "price": 149,
       "homiePrice": 129,
-      "stock": 19,
+      "stock": 29,
       "warehouses": {
-        "R1": 4,
+        "R1": 14,
         "R2": 8,
         "R3": 7
       }
@@ -294,9 +306,9 @@
       "name": "R-10",
       "price": 79,
       "homiePrice": 55,
-      "stock": 32,
+      "stock": 30,
       "warehouses": {
-        "R1": 22,
+        "R1": 20,
         "R2": 0,
         "R3": 10
       }
