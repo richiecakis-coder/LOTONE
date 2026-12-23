@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:13:16.810998+00:00",
+  "updatedAt": "2026-12-23T07:39:45.067193+00:00",
   "products": [
     {
       "id": "5-amino-1mq-50",
@@ -246,9 +246,9 @@
       "name": "Mots40",
       "price": 115,
       "homiePrice": 89,
-      "stock": 53,
+      "stock": 52,
       "warehouses": {
-        "R1": 16,
+        "R1": 15,
         "R2": 9,
         "R3": 28
       }
@@ -462,9 +462,9 @@
       "name": "SS-31 50",
       "price": 99,
       "homiePrice": 79,
-      "stock": 28,
+      "stock": 27,
       "warehouses": {
-        "R1": 12,
+        "R1": 11,
         "R2": 0,
         "R3": 16
       }
