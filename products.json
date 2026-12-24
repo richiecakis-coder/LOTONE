@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T21:05:48.962218+00:00",
+  "updatedAt": "2026-12-24T01:41:37.128866+00:00",
   "products": [
     {
       "id": "5-amino-1mq-50",
@@ -66,9 +66,9 @@
       "name": "Cialis tablets (mg unconfirmed)",
       "price": 0,
       "homiePrice": 0,
-      "stock": 1450,
+      "stock": 1430,
       "warehouses": {
-        "R1": 1450,
+        "R1": 1430,
         "R2": 0,
         "R3": 0
       }
@@ -390,9 +390,9 @@
       "name": "R-60",
       "price": 169,
       "homiePrice": 149,
-      "stock": 8,
+      "stock": 6,
       "warehouses": {
-        "R1": 8,
+        "R1": 6,
         "R2": 0,
         "R3": 0
       }
