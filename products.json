@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:15:08.564276+00:00",
+  "updatedAt": "2026-12-28T01:28:56.266220+00:00",
   "products": [
     {
       "id": "5-amino-1mq-50",
@@ -378,9 +378,9 @@
       "name": "R-50",
       "price": 0,
       "homiePrice": 0,
-      "stock": 4,
+      "stock": 2,
       "warehouses": {
-        "R1": 4,
+        "R1": 2,
         "R2": 0,
         "R3": 0
       }
@@ -390,9 +390,9 @@
       "name": "R-60",
       "price": 169,
       "homiePrice": 149,
-      "stock": 6,
+      "stock": 7,
       "warehouses": {
-        "R1": 6,
+        "R1": 7,
         "R2": 0,
         "R3": 0
       }
