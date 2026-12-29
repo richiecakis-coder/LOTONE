@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:15:00.282848+00:00",
+  "updatedAt": "2026-12-29T23:51:36.564105+00:00",
   "products": [
     {
       "id": "5-amino-1mq-50",
@@ -18,9 +18,9 @@
       "name": "Adamax 10",
       "price": 0,
       "homiePrice": 0,
-      "stock": 9,
+      "stock": 8,
       "warehouses": {
-        "R1": 9,
+        "R1": 8,
         "R2": 0,
         "R3": 0
       }
@@ -78,9 +78,9 @@
       "name": "CJC (no DAC)/IPA 5/5 mg",
       "price": 69,
       "homiePrice": 69,
-      "stock": 8,
+      "stock": 3,
       "warehouses": {
-        "R1": 8,
+        "R1": 3,
         "R2": 0,
         "R3": 0
       }
@@ -126,9 +126,9 @@
       "name": "GHKCU100",
       "price": 49,
       "homiePrice": 39,
-      "stock": 53,
+      "stock": 48,
       "warehouses": {
-        "R1": 25,
+        "R1": 20,
         "R2": 8,
         "R3": 20
       }
@@ -186,9 +186,9 @@
       "name": "HGH 191AA 10",
       "price": 0,
       "homiePrice": 0,
-      "stock": 1,
+      "stock": 8,
       "warehouses": {
-        "R1": 1,
+        "R1": 8,
         "R2": 0,
         "R3": 0
       }
@@ -198,9 +198,9 @@
       "name": "HGH 191AA 15",
       "price": 0,
       "homiePrice": 0,
-      "stock": 37,
+      "stock": 54,
       "warehouses": {
-        "R1": 0,
+        "R1": 17,
         "R2": 0,
         "R3": 37
       }
@@ -210,9 +210,9 @@
       "name": "Klow 80",
       "price": 149,
       "homiePrice": 129,
-      "stock": 29,
+      "stock": 27,
       "warehouses": {
-        "R1": 14,
+        "R1": 12,
         "R2": 8,
         "R3": 7
       }
@@ -246,9 +246,9 @@
       "name": "Mots40",
       "price": 115,
       "homiePrice": 89,
-      "stock": 52,
+      "stock": 48,
       "warehouses": {
-        "R1": 15,
+        "R1": 11,
         "R2": 9,
         "R3": 28
       }
@@ -282,9 +282,9 @@
       "name": "NAD+ 1000",
       "price": 99,
       "homiePrice": 49,
-      "stock": 13,
+      "stock": 11,
       "warehouses": {
-        "R1": 13,
+        "R1": 11,
         "R2": 0,
         "R3": 0
       }
@@ -294,9 +294,9 @@
       "name": "Pinealon 10",
       "price": 59,
       "homiePrice": 39,
-      "stock": 9,
+      "stock": 5,
       "warehouses": {
-        "R1": 5,
+        "R1": 1,
         "R2": 0,
         "R3": 4
       }
@@ -306,9 +306,9 @@
       "name": "R-10",
       "price": 79,
       "homiePrice": 55,
-      "stock": 25,
+      "stock": 24,
       "warehouses": {
-        "R1": 15,
+        "R1": 14,
         "R2": 0,
         "R3": 10
       }
@@ -330,9 +330,9 @@
       "name": "R-20",
       "price": 109,
       "homiePrice": 85,
-      "stock": 93,
+      "stock": 85,
       "warehouses": {
-        "R1": 44,
+        "R1": 36,
         "R2": 0,
         "R3": 49
       }
@@ -342,9 +342,9 @@
       "name": "R-30",
       "price": 149,
       "homiePrice": 115,
-      "stock": 28,
+      "stock": 27,
       "warehouses": {
-        "R1": 13,
+        "R1": 12,
         "R2": 0,
         "R3": 15
       }
@@ -390,9 +390,9 @@
       "name": "R-60",
       "price": 169,
       "homiePrice": 149,
-      "stock": 7,
+      "stock": 4,
       "warehouses": {
-        "R1": 7,
+        "R1": 4,
         "R2": 0,
         "R3": 0
       }
@@ -402,9 +402,9 @@
       "name": "Selank 10",
       "price": 49,
       "homiePrice": 29,
-      "stock": 21,
+      "stock": 22,
       "warehouses": {
-        "R1": 8,
+        "R1": 9,
         "R2": 8,
         "R3": 5
       }
@@ -414,9 +414,9 @@
       "name": "Selank 30",
       "price": 79,
       "homiePrice": 59,
-      "stock": 41,
+      "stock": 49,
       "warehouses": {
-        "R1": 26,
+        "R1": 34,
         "R2": 0,
         "R3": 15
       }
@@ -426,9 +426,9 @@
       "name": "Semax 10",
       "price": 49,
       "homiePrice": 29,
-      "stock": 70,
+      "stock": 69,
       "warehouses": {
-        "R1": 10,
+        "R1": 9,
         "R2": 0,
         "R3": 60
       }
@@ -438,9 +438,9 @@
       "name": "Semax 30",
       "price": 79,
       "homiePrice": 59,
-      "stock": 24,
+      "stock": 20,
       "warehouses": {
-        "R1": 24,
+        "R1": 20,
         "R2": 0,
         "R3": 0
       }
@@ -450,9 +450,9 @@
       "name": "SS-31 10",
       "price": 69,
       "homiePrice": 49,
-      "stock": 40,
+      "stock": 34,
       "warehouses": {
-        "R1": 8,
+        "R1": 2,
         "R2": 0,
         "R3": 32
       }
@@ -462,9 +462,9 @@
       "name": "SS-31 50",
       "price": 99,
       "homiePrice": 79,
-      "stock": 27,
+      "stock": 24,
       "warehouses": {
-        "R1": 11,
+        "R1": 8,
         "R2": 0,
         "R3": 16
       }
@@ -486,9 +486,9 @@
       "name": "T-30",
       "price": 89,
       "homiePrice": 69,
-      "stock": 48,
+      "stock": 43,
       "warehouses": {
-        "R1": 28,
+        "R1": 23,
         "R2": 0,
         "R3": 20
       }
@@ -498,9 +498,9 @@
       "name": "T-50",
       "price": 0,
       "homiePrice": 0,
-      "stock": 6,
+      "stock": 5,
       "warehouses": {
-        "R1": 6,
+        "R1": 5,
         "R2": 0,
         "R3": 0
       }
@@ -510,9 +510,9 @@
       "name": "TA-1 10",
       "price": 0,
       "homiePrice": 0,
-      "stock": 15,
+      "stock": 14,
       "warehouses": {
-        "R1": 5,
+        "R1": 4,
         "R2": 0,
         "R3": 10
       }
@@ -522,9 +522,9 @@
       "name": "Tesa10",
       "price": 79,
       "homiePrice": 69,
-      "stock": 29,
+      "stock": 20,
       "warehouses": {
-        "R1": 10,
+        "R1": 1,
         "R2": 0,
         "R3": 19
       }
@@ -546,9 +546,9 @@
       "name": "TestC250",
       "price": 129,
       "homiePrice": 79,
-      "stock": 38,
+      "stock": 36,
       "warehouses": {
-        "R1": 12,
+        "R1": 10,
         "R2": 2,
         "R3": 24
       }
@@ -558,9 +558,9 @@
       "name": "TestE250",
       "price": 129,
       "homiePrice": 79,
-      "stock": 12,
+      "stock": 11,
       "warehouses": {
-        "R1": 12,
+        "R1": 11,
         "R2": 0,
         "R3": 0
       }
@@ -594,9 +594,9 @@
       "name": "Vendor Bac 3mL",
       "price": 20,
       "homiePrice": 10,
-      "stock": 78,
+      "stock": 77,
       "warehouses": {
-        "R1": 15,
+        "R1": 14,
         "R2": 3,
         "R3": 60
       }
@@ -606,9 +606,9 @@
       "name": "Wolverine 10",
       "price": 69,
       "homiePrice": 49,
-      "stock": 20,
+      "stock": 16,
       "warehouses": {
-        "R1": 20,
+        "R1": 16,
         "R2": 0,
         "R3": 0
       }
