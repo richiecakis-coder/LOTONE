@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:46:24.490761+00:00",
+  "updatedAt": "2026-12-29T10:29:10.718138+00:00",
   "products": [
     {
       "id": "5-amino-1mq-50",
@@ -594,9 +594,9 @@
       "name": "Vendor Bac 3mL",
       "price": 20,
       "homiePrice": 10,
-      "stock": 82,
+      "stock": 78,
       "warehouses": {
-        "R1": 19,
+        "R1": 15,
         "R2": 3,
         "R3": 60
       }
